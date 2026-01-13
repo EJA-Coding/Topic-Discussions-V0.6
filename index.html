@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Uplink</title>
+
+    <!-- Classiques -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap"
+        rel="stylesheet">
+    <!-- Google Sans Flex -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Ubuntu -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Roboto -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@400..700&family=Fredericka+the+Great&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Anton -->
+
+    <!-- Atypiques et Titres -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <!--Fredericka the Great-->
+
+    <!-- Caligraphiques -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@400..700&family=Fredericka+the+Great&family=Grechen+Fuemen&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Grechen Fuemen -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@400..700&family=Fredericka+the+Great&family=Grechen+Fuemen&family=Nothing+You+Could+Do&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Nothing You Could Do -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Fredericka+the+Great&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Caveat -->
+
+    <link rel="stylesheet" href="index/CSS/left.css">
+    <link rel="stylesheet" href="index/CSS/middle.css">
+    <link rel="stylesheet" href="index/CSS/right.css">
+    <link rel="stylesheet" href="index/CSS/global.css">
+    <link rel="stylesheet" href="index/CSS/pop-up.css">
+    <link rel="stylesheet" href="index/CSS/full-settings.css">
+    <link rel="stylesheet" href="index/CSS/light-theme.css">
+</head>
+
+<body>
+
+
+
+    <div class="topic-get" onclick="closePopUp()"></div>
+    <div class="profile-get" onclick="getProfileInfos()"></div>
+    <div class="name-topic"><input type="text" placeholder="Name of the Topic" class="topic-create-input"
+            onkeydown="isEnter(event)">
+        <button class="topic-create-button" onclick="createTopic()">OK</button>
+        <img src="index/pictures/closepopup.png" alt="" class="close-picture" onclick="closePopUp()">
+        <div class="error1">
+            <p>Please add a name to the topic</p>
+        </div>
+    </div>
+
+    <div class="global-container">
+
+        <div class="content-right">
+            <div class="left-section">
+                <div class="main-topic">
+                    Topics
+                </div>
+                <div class="left-topics-create">
+                    <div class="topics-container"></div>
+                    <div>
+                        <button class="create-button" onclick="showPopUp()">
+                            <p class="plus">+</p>
+                            <p>Create a topic</p>
+                        </button>
+                    </div>
+
+                </div>
+
+
+
+
+            </div>
+
+
+            <div class="middle-section">
+                <div class="topic-row">
+                    <div class="topic-infos">
+                        <div class="topic-name"></div>
+                        <div class="members-text">Members</div>
+                        <button class="topics-settings"><img
+                                src="index/pictures/a571f13c-100b-4e4c-89ae-99409a27b2c3.png"
+                                class="option-image"></button>
+                    </div>
+                    <div class="chat-container">
+                        <div class="js-chat">
+                            <!--Profile infos-->
+                            <div class="profile-infos">
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="user-typing">
+                        <div class="js-typing">
+                            <p></p>
+                        </div>
+                        <div class="input-text-container">
+                            <input type="text" class="text" onkeydown="getMessageInput(event); isUserTyping(event)">
+                            <button class="send-button" onclick="sendMessage()"><img src="index/pictures/send.png"
+                                    alt="" class="send-img"></button>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="right-section">
+            <div class="global-right-section">
+                <div class="profile-container" onclick="getProfileInfos()">
+                    <!--la photo est set dans le javascript-->
+                </div>
+                <div class="notifications-container" onclick="seeNotifs()">
+                    <img src="index/pictures/notif.png" class="notif-img">
+                    <div class="notif-count-container">
+                        <p class="notif-count"></p>
+                    </div>
+                </div>
+                <div class="see-notifs">
+                    <div class="real-notif not-seen-notif">
+                        <p></p>
+                    </div>
+                    <div class="real-notif not-seen-notif">
+                        <p class="notif-text">
+                            testesttestestetstetstestetstetsttetetstestesttestestetstetstestetstetsttetets</p>
+                    </div>
+                    <div class=" real-notif not-seen-notif">
+
+                    </div>
+                    <div class="real-notif">
+
+                    </div>
+                    <div class="real-notif">
+
+                    </div>
+                    <div class="real-notif">
+
+                    </div>
+                    <div class="real-notif">
+
+                    </div>
+
+                </div>
+
+                <div class="logout"><a href="login-page.html"><img src="index/pictures/logout.png" alt=""
+                            class="logout-picture"></a></div>
+                <div class="general-settings" onclick="showSettings()"><img src="index/pictures/settings.png" alt=""
+                        class="settings-picture">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="full-settings">
+        <img src="index/pictures/closepopup.png" class="close-settings" onclick="showSettings()">
+        <div class="left-section-settings">
+            <div class="account-settings">
+                <p class="title-setting-account">Account</p>
+                <hr class="limit">
+                <div class="test-settings" onclick="themeSettings()">
+                    <p>Theme</p>
+                </div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+                <div class="test-settings"></div>
+            </div>
+        </div>
+        <div class="page-settings"></div>
+        <div class="page-settings-theme opacity">
+            <p class="change-theme-text">Change theme</p>
+            <!--switch ON/OFF HTML-->
+            <div class="switch" onclick="changeTheme()">
+                <div class="slider"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="index/scripts/script.js"></script>
+    <script src="index/scripts/settings.js"></script>
+    <script src="https://unpkg.com/dayjs@1.11.10/dayjs.min.js"></script>
+</body>
+
+</html>
